@@ -33,7 +33,7 @@ status: ACTIVE_HUNTING
 ## ⚡ DEPLOYED SYSTEMS
 
 <p align="center">
-  <a href="https://github.com/Black0ffR/omega-unified"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Black0ffR&repo=omega-unified&theme=vision-friendly-dark&border_color=00ff88&title_color=00ff88&icon_color=00ff88&text_color=cccccc&bg_color=0a0a0a" /></a>
+  <a href="https://github.com/Black0ffR/omega-unified"><img src="https://github-readme-stats-gamma-murex.vercel.app/api/pin/?username=Black0ffR&repo=omega-unified&theme=vision-friendly-dark&border_color=00ff88&title_color=00ff88&icon_color=00ff88&text_color=cccccc&bg_color=0a0a0a" /></a>
 </p>
 
 | Project | Lines | Description | Status |
@@ -55,14 +55,14 @@ status: ACTIVE_HUNTING
 ## 🏆 ACHIEVEMENT MATRIX
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Black0ffR&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=7" />
+  <img src="https://github-profile-trophy-gamma.vercel.app/?username=Black0ffR&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=7" />
 </p>
 
 ## 📊 SIGNAL METRICS
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Black0ffR&show_icons=true&theme=vision-friendly-dark&border_color=00ff88&icon_color=00ff88&title_color=00ff88&text_color=cccccc&bg_color=0a0a0a&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Black0ffR&layout=compact&theme=vision-friendly-dark&border_color=00aaff&title_color=00aaff&text_color=cccccc&bg_color=0a0a0a" />
+  <img height="170" src="https://github-readme-stats-gamma-murex.vercel.app/api?username=Black0ffR&show_icons=true&theme=vision-friendly-dark&border_color=00ff88&icon_color=00ff88&title_color=00ff88&text_color=cccccc&bg_color=0a0a0a&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats-gamma-murex.vercel.app/api/top-langs/?username=Black0ffR&layout=compact&theme=vision-friendly-dark&border_color=00aaff&title_color=00aaff&text_color=cccccc&bg_color=0a0a0a" />
 </p>
 
 <p align="center">
