@@ -1,108 +1,105 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:00ff88&height=240&section=header&text=Black0ffR&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=ZERO-DAY%20HUNTER%20%7C%20OFFENSIVE%20SECURITY%20%7C%20TOOL%20ARCHITECT&descAlignY=55&descSize=18">
-  <img alt="header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:00ff88&height=240&section=header&text=Black0ffR&fontSize=72&fontColor=111111&animation=fadeIn&fontAlignY=36&desc=ZERO-DAY%20HUNTER%20%7C%20OFFENSIVE%20SECURITY%20%7C%20TOOL%20ARCHITECT&descAlignY=55&descSize=18">
-</picture>
-
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=800&color=00FF88&center=true&vCenter=true&width=800&height=60&lines=%24+whoami+%E2%80%94+Bug+Bounty+Hunter+%26+Tool+Architect;%24+ls+skills+%E2%80%94+JS+Recon+%7C+AST+Taint+%7C+Web3+%7C+Cloud+Infra;%24+cat+%2Fetc%2Fos-release+%E2%80%94+Termux+aarch64+%7C+Node.js+%7C+Go;%24+ping+target.com+%E2%80%94+273+findings+in+10.7s+on+Juice+Shop;%24+_+%E2%80%94+Hunting+every+day.+No+excuses." alt="Typing SVG" /></a>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00c987&height=220&section=header&text=Black0ffR&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20DEVELOPMENT%20%7C%20APPLICATION%20SECURITY%20%7C%20SECURITY%20TOOLING&descAlignY=59&descSize=15"
+    alt="Black0ffR — Full-Stack Development, Application Security, Security Tooling"
+  />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Black0ffR&color=00ff88&style=for-the-badge&label=SCANS" />
-  <img src="https://img.shields.io/github/followers/Black0ffR?label=WATCHERS&style=for-the-badge&color=00aaff" />
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-00ff88?style=for-the-badge&labelColor=0a0a0a" />
-  <img src="https://img.shields.io/badge/Ω-OMEGA%20UNIFIED-ff0044?style=for-the-badge&labelColor=0a0a0a" />
-</p>
-
----
-
-```yaml
-handle: Black0ffR
-role: Bug Bounty Hunter & Security Tool Architect
-environment: termux_aarch64
-stack: [Node.js, Go, Rust, Python]
-toolsets:
-  - JS/TS: [omega-unified, taint-ast, webpack-resolver, jsreaper]
-  - recon: [subfinder, httpx, katana, nuclei, ffuf, gau]
-  - mobile: [apktool, jadx, frida, objection]
-  - web3: [foundry, slither, ethers.js]
-mindset: "Build the tool. Break the target. Automate the chain."
-status: ACTIVE_HUNTING
-```
-
-## ⚡ DEPLOYED SYSTEMS
-
-<p align="center">
-  <a href="https://github.com/Black0ffR/omega-unified"><img src="https://github-readme-stats-gamma-murex.vercel.app/api/pin/?username=Black0ffR&repo=omega-unified&theme=vision-friendly-dark&border_color=00ff88&title_color=00ff88&icon_color=00ff88&text_color=cccccc&bg_color=0a0a0a" /></a>
-</p>
-
-| Project | Lines | Description | Status |
-|---------|-------|-------------|--------|
-| **Ω Omega Unified** | 2,325 | Zero-dep JS scanner — webpack deobf, AST taint, SW analysis, chunk graph | `ACTIVE` |
-| **Taint AST Engine** | 625 | Custom JS tokenizer v3 — 43 taint flows, 160 tracked variables | `DEPLOYED` |
-| **JsReaper** | — | JS secret harvester — 150+ patterns, entropy analysis | `ACTIVE` |
-| **Omegalint** | — | Config-driven suppression + SARIF/HTML/GitHub Annotations output | `ACTIVE` |
-
-## 🏴 BOUNTY CHAIN LOG
-
-<br clear="both">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Black0ffR/Black0ffR/main/.github/assets/github-contribution-grid-snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Black0ffR/Black0ffR/main/.github/assets/github-contribution-grid-snake.svg">
-</picture>
-
-## 🏆 ACHIEVEMENT MATRIX
-
-<p align="center">
-  <img src="https://github-profile-trophy-gamma.vercel.app/?username=Black0ffR&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=7" />
-</p>
-
-## 📊 SIGNAL METRICS
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats-gamma-murex.vercel.app/api?username=Black0ffR&show_icons=true&theme=vision-friendly-dark&border_color=00ff88&icon_color=00ff88&title_color=00ff88&text_color=cccccc&bg_color=0a0a0a&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats-gamma-murex.vercel.app/api/top-langs/?username=Black0ffR&layout=compact&theme=vision-friendly-dark&border_color=00aaff&title_color=00aaff&text_color=cccccc&bg_color=0a0a0a" />
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1000&color=00FF9C&background=0D1117&center=true&vCenter=true&width=850&height=52&duration=3000&lines=%3E+FULL-STACK+DEVELOPER;%3E+APPLICATION+SECURITY+RESEARCHER;%3E+BUILDING+PRACTICAL+SECURITY+TOOLS;%3E+STATIC+ANALYSIS+%7C+TAINT+TRACKING+%7C+AUTOMATION"
+      alt="Typing SVG: Full-stack developer, application security researcher, building practical security tools"
+    />
+  </a>
 </p>
 
 <p align="center">
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Black0ffR&theme=react-dark&hide_border=true&bg_color=0a0a0a&color=00ff88&line=00ff88&point=ffffff" />
+  <a href="https://github.com/Black0ffR/omega-sast">
+    <img src="https://img.shields.io/badge/Featured%20Project-omega--sast-00c987?style=for-the-badge&labelColor=0d1117" alt="Featured project: omega-sast" />
+  </a>
+  <a href="https://github.com/Black0ffR/omega-unified">
+    <img src="https://img.shields.io/badge/JavaScript-Security%20Tooling-3178C6?style=for-the-badge&labelColor=0d1117" alt="JavaScript security tooling" />
+  </a>
 </p>
 
-## 🛠️ TOOLCHAIN ARSENAL
+## `whoami`
+
+I'm a **full-stack developer and security researcher** who builds practical software and tools for understanding, testing, and improving web applications.
+
+My current focus is **JavaScript application security**: analyzing production bundles, exploring source-to-sink flows, automating repetitive analysis, and turning suspicious patterns into findings that can be investigated and verified. I also work across web development and security tooling.
+
+> Build useful tools. Validate findings. Automate repetitive work.
+
+## `featured_projects`
+
+### [omega-sast](https://github.com/Black0ffR/omega-sast)
+A zero-dependency static-analysis engine for JavaScript bundles, built to help security researchers inspect minified, framework-heavy client-side code.
+
+- Structural AST analysis and inter-procedural taint tracking
+- Obfuscator fingerprinting and bundle investigation
+- Security-focused reporting and analysis workflows
+
+### [omega-unified](https://github.com/Black0ffR/omega-unified)
+A JavaScript security scanner focused on modern bundled applications.
+
+- Webpack bundle and chunk-graph analysis
+- AST-based taint analysis and deobfuscation workflows
+- Service-worker and client-side attack-surface investigation
+
+### [google-api-key-tools](https://github.com/Black0ffR/google-api-key-tools)
+A toolkit for discovering and evaluating exposed Google API keys during **authorized** security assessments.
+
+- Multi-endpoint checks and capability testing
+- Evidence-oriented reporting
+- Tools for repeatable assessment workflows
+
+> A tool's detection is a starting point—not automatically a confirmed vulnerability. I value reproducible evidence, accurate impact assessment, and clear limitations over raw finding counts.
+
+## `research_interests`
+
+- **Full-stack development:** web interfaces, APIs, backend logic, debugging, and maintainable applications
+- **Application security:** JavaScript security, authorization testing, client-side attack surfaces, and vulnerability validation
+- **Security engineering:** static analysis, AST-based analysis, taint tracking, automation, and reporting
+- **Additional areas:** reconnaissance, mobile application analysis, and smart-contract security research
+
+## `stack --core`
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=ffffff" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=ffffff" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffffff" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=ffffff" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=ffffff" alt="Rust" />
+  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=ffffff" alt="Solidity" />
+</p>
+
+**Security and analysis tools I use or explore:** Subfinder, httpx, Katana, Nuclei, ffuf, gau, Frida, JADX, Apktool, Foundry, and Slither.
+
+## `operating_principles`
+
+- **Reproducibility:** document the setup, inputs, commands, and expected output.
+- **Evidence over hype:** distinguish code patterns and candidates from validated vulnerabilities.
+- **Maintainability:** invest in tests, useful documentation, clear limitations, and regression coverage.
+- **Responsible research:** test only systems I own or am explicitly authorized to assess.
+
+## `connect`
+
+I'm interested in useful open-source developer tools, JavaScript application security, security automation, and practical full-stack projects.
+
+<p>
+  <a href="https://www.linkedin.com/in/chinekezi-anselem-junior">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://github.com/Black0ffR?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-00c987?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Explore GitHub repositories" />
+  </a>
+</p>
+
+- [HackerOne](https://hackerone.com/Black0ffR)
+- [Bugcrowd](https://bugcrowd.com/Black0ffR)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
+  <sub>Build deliberately. Test responsibly. Ship work people can verify.</sub>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Termux-ARM64-00ff00?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Subfinder-FF6C37?style=flat-square&logo=go&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Nuclei-FF6C37?style=flat-square&logo=checkmarx&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Frida-00FF00?style=flat-square&logo=javascript&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Foundry-000000?style=flat-square&logo=solidity&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Semgrep-93C47D?style=flat-square&logo=semgrep&labelColor=0d1117" />
-</p>
-
-## 🔗 CONNECTION VECTORS
-
-<p align="center">
-  <a href="https://github.com/Black0ffR"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://hackerone.com/Black0ffR"><img src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white"/></a>
-  <a href="https://bugcrowd.com/Black0ffR"><img src="https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white"/></a>
-</p>
-
----
-
-<p align="center">
-  <sub><code>█ SYSTEM READY █ ${whoami}@black0ffr:~$ █ ./hunt.sh --target $TARGET --auto █</code></sub>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:0a0a0a&height=120&section=footer">
-  <img alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:0a0a0a&height=120&section=footer">
-</picture>
