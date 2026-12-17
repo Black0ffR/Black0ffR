@@ -31,6 +31,19 @@ My current focus is **JavaScript application security**: analyzing production bu
 
 > Build useful tools. Validate findings. Automate repetitive work.
 
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=Black0ffR&show_icons=true&hide_border=true&theme=transparent&title_color=00c987&icon_color=00c987&text_color=c9d1d9&rank_icon=github"
+    alt="Black0ffR GitHub statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Black0ffR&layout=compact&hide=html,css&langs_count=6&hide_border=true&theme=transparent&title_color=00c987&text_color=c9d1d9"
+    alt="Black0ffR top programming languages"
+  />
+</p>
+
 ## `featured_projects`
 
 ### [omega-sast](https://github.com/Black0ffR/omega-sast)
@@ -84,9 +97,22 @@ A toolkit for discovering and evaluating exposed Google API keys during **author
 - **Maintainability:** invest in tests, useful documentation, clear limitations, and regression coverage.
 - **Responsible research:** test only systems I own or am explicitly authorized to assess.
 
+## `contributions`
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset=".github/assets/github-contribution-grid-snake-dark.svg"
+  />
+  <img
+    alt="Animated GitHub contribution grid"
+    src=".github/assets/github-contribution-grid-snake.svg"
+  />
+</picture>
+
 ## `connect`
 
-I'm interested in useful open-source developer tools, JavaScript application security, security automation, and practical full-stack projects.
+I'm interested in useful open-source developer tools, JavaScript application security, security automation, and practical full-stack projects. Read more at [black0ffr.indepthclues.workers.dev](https://black0ffr.indepthclues.workers.dev/).
 
 <p>
   <a href="https://www.linkedin.com/in/chinekezi-anselem-junior">
